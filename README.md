@@ -2,10 +2,9 @@
 
 # SnipTag
 
-**先定主題，再連續截圖 —— 檔名自動接續 `週會_01`、`週會_02`、`週會_03`…**
+**設定一次主題，截圖就能依序存成 `週會_01.png`、`週會_02.png`、`週會_03.png`。**
 
-一個常駐系統匣的 Windows 截圖工具。框選、標註、釘圖一應俱全，
-而且把「開會時連續截圖、每張都要重新命名」這件事整個拿掉。
+這款 Windows 截圖工具常駐系統匣，支援框選、標註與釘圖。開會時連拍三十張投影片，也只要取一次名字。
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PySide6](https://img.shields.io/badge/PySide6-6.6%2B-41CD52?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython/)
@@ -14,32 +13,27 @@
 
 <img src="docs/annotate.png" alt="SnipTag 框選與標註畫面" width="820">
 
+[**下載 Windows 執行檔與校驗檔**](https://github.com/and910805/SnipTag/releases/latest) · [快速上手](#快速上手) · [從原始碼啟動](#從原始碼啟動)
+
 </div>
 
 ---
 
-## 這個工具在解決什麼
+## 先試著連拍兩張
 
-一場線上會議，簡報一頁一頁換，你想把每一頁都留下來。
+在 [v1.3.1 下載頁](https://github.com/and910805/SnipTag/releases/tag/v1.3.1) 的 Assets 取得 `SnipTag.exe` 和 `SnipTag.exe.sha256`。執行檔尚未簽章，請確認來源，並在檔案所在目錄用 PowerShell 核對雜湊值。
 
-用一般的截圖工具，流程是這樣的：**框選 → 存檔對話框 → 想檔名 → 打字 → 選資料夾 → 存檔**。
-一場會議三十張，光是命名就打了三十次字，而且事後看到 `擷取畫面 2026-08-12 143052.png`
-根本認不出哪張是哪張。
-
-SnipTag 把這段砍成一個動作：
-
-```
-Ctrl+F1  設定主題 → 輸入「週會」
-
-Shift+F1 框一下 → 週會_01.png   ← 放開滑鼠的瞬間就存好了
-Shift+F1 框一下 → 週會_02.png
-Shift+F1 框一下 → 週會_03.png
+```powershell
+Get-FileHash .\SnipTag.exe -Algorithm SHA256
 ```
 
-沒有對話框、沒有打字、不用選資料夾。整場會議就是「框、放、框、放」。
+確認輸出中的 Hash 和同版校驗檔一致後，再開啟程式。若不一致，請勿執行。
 
-> 「週會」只是這裡的範例。主題就是**你自己隨手取的任何名字** ——
-> 中英文、數字、空白都可以，換個主題編號就從 `01` 重新開始。
+1. 按 **Ctrl + F1**，輸入一個全新主題，例如「週會」。
+2. 按 **Shift + F1** 框選一次，放開後會存成 `週會_01.png`。
+3. 再按 **Shift + F1** 框第二張，這次會得到 `週會_02.png`。如果資料夾裡早已有同主題截圖，編號會接續下去。
+
+主題可以包含中文、英文、數字與空白。想先標註再存檔，可用 [F1 預覽模式](#快速上手)。
 
 ---
 
@@ -72,28 +66,17 @@ Shift+F1 框一下 → 週會_03.png
 ### 系統需求
 
 - Windows 10 / 11
-- Python 3.10 以上
+- 使用 Windows 執行檔可直接啟動。從原始碼開發時需要 Python 3.10 以上。
 
 > 全域熱鍵與視窗偵測使用 Win32 API。在 macOS / Linux 上程式仍可啟動，
 > 但熱鍵與視窗自動偵測不會作用。
 
-### 步驟
+### 從原始碼啟動
 
 ```bash
 git clone https://github.com/and910805/SnipTag.git
-```
-
-```bash
 cd SnipTag
-```
-
-```bash
-pip install -r requirements.txt
-```
-
-### 啟動
-
-```bash
+python -m pip install -r requirements.txt
 python -m sniptag
 ```
 
