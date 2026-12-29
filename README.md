@@ -1,27 +1,31 @@
-<div align="center">
-
 <p align="center">
   <img src="docs/project-mark.svg" width="72" height="72" alt="SnipTag 標誌">
 </p>
 
-# SnipTag
+<h1 align="center">SnipTag</h1>
 
-**設定一次主題，截圖就能依序存成 `週會_01.png`、`週會_02.png`、`週會_03.png`。**
+<p align="center">
+  設定一次主題，截圖就能依序存成 <code>週會_01.png</code>、<code>週會_02.png</code>、<code>週會_03.png</code>。
+</p>
+
+<p align="center">
+  <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white"></a>
+  <a href="https://doc.qt.io/qtforpython/"><img alt="PySide6" src="https://img.shields.io/badge/PySide6-6.6%2B-41CD52?logo=qt&logoColor=white"></a>
+  <a href="#系統需求"><img alt="Platform" src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?logo=windows&logoColor=white"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/and910805/SnipTag/releases/latest"><strong>下載執行檔</strong></a> ·
+  <a href="#快速上手">快速上手</a> ·
+  <a href="#從原始碼啟動">從原始碼啟動</a>
+</p>
+
+<p align="center">
+  <img src="docs/annotate.png" alt="SnipTag 框選與標註畫面" width="880">
+</p>
 
 這款 Windows 截圖工具常駐系統匣，支援框選、標註與釘圖。開會時連拍三十張投影片，也只要取一次名字。
-
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![PySide6](https://img.shields.io/badge/PySide6-6.6%2B-41CD52?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?logo=windows&logoColor=white)](#系統需求)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-<img src="docs/annotate.png" alt="SnipTag 框選與標註畫面" width="820">
-
-[**下載 Windows 執行檔與校驗檔**](https://github.com/and910805/SnipTag/releases/latest) · [快速上手](#快速上手) · [從原始碼啟動](#從原始碼啟動)
-
-</div>
-
----
 
 ## 先試著連拍兩張
 
@@ -38,8 +42,6 @@ Get-FileHash .\SnipTag.exe -Algorithm SHA256
 3. 再按 **Shift + F1** 框第二張，這次會得到 `週會_02.png`。如果資料夾裡早已有同主題截圖，編號會接續下去。
 
 主題可以包含中文、英文、數字與空白。想先標註再存檔，可用 [F1 預覽模式](#快速上手)。
-
----
 
 ## 主要功能
 
@@ -62,8 +64,6 @@ Get-FileHash .\SnipTag.exe -Algorithm SHA256
 | 🖼️ | **輸出效果** | 圓角、陰影、外框，貼進文件或簡報直接就很好看 |
 | 🚀 | **開機自動啟動** | 設定裡勾一下就常駐，不需要系統管理員權限 |
 | 📦 | **純本機執行** | 沒有網路連線、沒有帳號、沒有雲端，設定就一個 JSON |
-
----
 
 ## 安裝
 
@@ -104,25 +104,25 @@ python -m sniptag
 > 用 exe 版的話，**搬動 `SnipTag.exe` 的位置之後要重新勾選一次**，
 > 因為啟動項記的是當初那個路徑。
 
----
-
 ## 第一次啟動
 
 會跳出一份五頁的使用教學，把核心流程講完 —— 主題命名、兩種截圖方式、
 標註、釘圖與歷史。最後一頁可以直接勾選開機自動啟動，關掉之後會請你設定第一個主題。
 
-<img src="docs/welcome.png" alt="使用教學" width="520">
+<p align="center">
+  <img src="docs/welcome.png" alt="使用教學" width="520">
+</p>
 
 之後想再看一次，從系統匣圖示右鍵選「使用教學…」即可。
-
----
 
 ## 快速上手
 
 **1. 設定這場會議的主題** —— 按 `Ctrl+F1`，輸入 `週會`。
 對話框會即時告訴你下一張會存成什麼。
 
-<img src="docs/topic.png" alt="設定主題" width="480">
+<p align="center">
+  <img src="docs/topic.png" alt="設定主題" width="480">
+</p>
 
 **2. 開始截圖** —— 按 `Shift+F1`，框一下，放開滑鼠。檔案已經存好了。
 
@@ -130,28 +130,32 @@ python -m sniptag
 
 **3. 換一場會議** —— 再按 `Ctrl+F1` 換個主題，編號自動從 `01` 重新開始。
 
----
-
 ## 使用畫面
 
 ### 框選中：暗化背景、即時尺寸、像素放大鏡
 
 放大鏡顯示游標座標與該點色碼，尺寸標籤顯示的是**實際會存下來的像素數**。
 
-<img src="docs/capture.png" alt="框選中" width="820">
+<p align="center">
+  <img src="docs/capture.png" alt="框選中" width="820">
+</p>
 
 ### 框選完成：工具列直接告訴你檔名
 
 左下角的 `→ 週會_03.png` 就是按下「存檔」後的結果。框好之後還能拖曳邊角調整、整塊搬移。
 
-<img src="docs/toolbar.png" alt="工具列" width="820">
+<p align="center">
+  <img src="docs/toolbar.png" alt="工具列" width="820">
+</p>
 
 ### 標註：矩形、箭頭、螢光筆、馬賽克、文字
 
 上排選工具與顏色粗細，畫錯了 `Ctrl`+`Z` 復原。標註是向量繪製，
 輸出時才畫到原生解析度上，所以在高 DPI 螢幕也不會糊。
 
-<img src="docs/annotate.png" alt="標註" width="820">
+<p align="center">
+  <img src="docs/annotate.png" alt="標註" width="820">
+</p>
 
 ### 輔助框：滑鼠移過去，點一下就好
 
@@ -162,7 +166,9 @@ python -m sniptag
 把瀏覽器頁面內的文章區塊、圖片、表格等元素加進候選 ——
 Chrome / Edge / Electron 這類「整個網頁是一塊畫布」的程式也能精準框選。
 
-<img src="docs/window-detect.png" alt="輔助框自動偵測" width="820">
+<p align="center">
+  <img src="docs/window-detect.png" alt="輔助框自動偵測" width="820">
+</p>
 
 ### 滾動截圖：整篇長文章一張搞定
 
@@ -183,23 +189,27 @@ Chrome / Edge / Electron 這類「整個網頁是一塊畫布」的程式也能�
 
 滾輪縮放、`Ctrl`+滾輪調透明度，對照兩份資料時很方便。
 
-<img src="docs/pin.png" alt="釘圖" width="820">
+<p align="center">
+  <img src="docs/pin.png" alt="釘圖" width="820">
+</p>
 
 ### 截圖歷史：剛剛那張手滑關掉了也救得回來
 
 最近 30 張都留著，可以重新存檔（一樣自動命名）、複製或釘選。
 只放在記憶體裡，關掉程式就清空 —— 這是給「手滑」用的，不是備份機制。
 
-<img src="docs/history.png" alt="截圖歷史" width="700">
+<p align="center">
+  <img src="docs/history.png" alt="截圖歷史" width="700">
+</p>
 
 ### 設定
 
-<img src="docs/settings.png" alt="設定" width="640">
+<p align="center">
+  <img src="docs/settings.png" alt="設定" width="640">
+</p>
 
 > 以上畫面由 [`docs/make_screenshots.py`](docs/make_screenshots.py) 產生，
 > 內容是合成的假桌面，任何人重跑都會得到一樣的圖。
-
----
 
 ## 熱鍵
 
@@ -259,7 +269,9 @@ Chrome / Edge / Electron 這類「整個網頁是一塊畫布」的程式也能�
 
 工具列全部使用圖示，**滑鼠停上去，工具列左下角就會寫出那是什麼功能與快捷鍵**：
 
-<img src="docs/toolbar-hint.png" alt="工具列提示" width="820">
+<p align="center">
+  <img src="docs/toolbar-hint.png" alt="工具列提示" width="820">
+</p>
 
 
 除了顏色（六個常用色 + `＋` 自訂）與五段粗細，還有四個樣式開關：
@@ -318,8 +330,6 @@ Chrome / Edge / Electron 這類「整個網頁是一塊畫布」的程式也能�
 > 開了滑鼠穿透之後，那張圖就收不到鍵盤與滑鼠了 —— 邊框會變成橘色提醒你。
 > 要救回來請用系統匣選單的「解除所有滑鼠穿透」。
 
----
-
 ## 檔名樣板
 
 預設樣板是 `{topic}_{n:02d}`，可在設定裡改。
@@ -352,8 +362,6 @@ Chrome / Edge / Electron 這類「整個網頁是一塊畫布」的程式也能�
 
 打開「每個主題各開一個子資料夾」後，會存成 `<存檔資料夾>/週會/週會_01.png`。
 
----
-
 ## 多螢幕與混合 DPI
 
 支援不同縮放比例的螢幕混用 —— 例如筆電 200% 搭配外接螢幕 100%。
@@ -367,8 +375,6 @@ Chrome / Edge / Electron 這類「整個網頁是一塊畫布」的程式也能�
 - 視窗自動偵測在兩台螢幕上都對得準
 
 這段邏輯有獨立測試，用模擬的螢幕組態驗證，不需要真的接上外接螢幕。
-
----
 
 ## 設定檔
 
@@ -389,8 +395,6 @@ Chrome / Edge / Electron 這類「整個網頁是一塊畫布」的程式也能�
   "hotkey_topic": "Ctrl+F1"
 }
 ```
-
----
 
 ## 專案結構
 
@@ -421,8 +425,6 @@ sniptag/
 核心抽象是 `screens.DesktopShot`：一次桌面擷取的結果，內含整個虛擬桌面的實體像素，
 以及每台螢幕的座標對應。所有「邏輯座標 ↔ 實體像素」的換算都經過它，
 其他模組不需要知道 DPI 的存在。
-
----
 
 ## 開發
 
@@ -517,8 +519,6 @@ Microsoft Store 會重新簽署並提供安裝與自動更新。不要把 unsign
 Store 版的開機啟動由 MSIX `windows.startupTask` 管理，不把版本化的
 `WindowsApps` 路徑寫進登錄檔。使用者可在工作管理員的「啟動應用程式」頁面停用。
 
----
-
 ## 關於「不明的發行者」
 
 目前發布的 `SnipTag.exe` **尚未具有受信任的程式碼簽章**，所以 Windows
@@ -583,8 +583,6 @@ Python 直譯器本身是有簽章的，通常不會被攔。
 > 已啟用 **Smart App Control** 的機器比較特別：它要求檔案有足夠的信譽或
 > 受信任的簽章，自己做的自簽憑證幫不上忙。那種情況請直接用原始碼執行。
 
----
-
 ## 常見問題
 
 **熱鍵沒反應？**
@@ -614,14 +612,10 @@ SnipTag 啟動時會跳通知告訴你哪幾個熱鍵註冊失敗，到「設定
 滑鼠停在任何一個圖示上都會顯示名稱與快捷鍵。
 圖形工具用圖形表示，掃一眼就找得到，不用讀字。
 
----
-
 ## Privacy
 
 SnipTag 在本機處理截圖、剪貼簿內容與設定，不包含遙測或使用情形分析。
 詳情請參閱 [Privacy Policy / 隱私權政策](PRIVACY.md)。
-
----
 
 ## License
 
