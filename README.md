@@ -1,5 +1,9 @@
 <div align="center">
 
+<p align="center">
+  <img src="docs/project-mark.svg" width="72" height="72" alt="SnipTag 標誌">
+</p>
+
 # SnipTag
 
 **設定一次主題，截圖就能依序存成 `週會_01.png`、`週會_02.png`、`週會_03.png`。**

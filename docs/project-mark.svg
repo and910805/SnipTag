@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <title>SnipTag</title>
+  <style>
+    svg { fill: #17212D; color: #009278 }
+    @media (prefers-color-scheme: dark) {
+      svg { fill: #E6EDF3; color: #33DBB6 }
+    }
+  </style>
+  <path d="M3 3h18v6H9v12H3Zm42 42H27v-6h12V27h6Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="M26 5h17v17L21 44 4 27ZM34 10.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"/>
+</svg>
